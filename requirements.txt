@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy==2.3.4
+keyboard
+pywin32
+mss
+pyautogui
+dxcam
+pynput
+PyQt5
+onnxruntime-gpu

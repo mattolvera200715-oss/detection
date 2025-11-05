@@ -1,0 +1,11 @@
+path: ../datasets/fortnite_skins  # dataset root dir, relative to where YOLO runs
+train: train/images  # train images (relative to 'path')
+val: val/images  # val images (relative to 'path')
+
+# Classes
+names:
+  0: default_skin
+  1: battle_pass_skin
+  2: item_shop_skin
+  3: promotional_skin
+  4: exclusive_skin
